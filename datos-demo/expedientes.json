@@ -1,0 +1,62 @@
+[
+  {
+    "referencia": "EX-0001",
+    "nombre": "Almacén Alerce",
+    "rut": "DEMO-1",
+    "email": "ficha1@cordillera.invalid",
+    "telefono": "DEMO-TELEFONO-1",
+    "direccion": "Pasaje de Demostración 1, Chile",
+    "ramo": "incendio",
+    "vencimiento": "2026-12-03"
+  },
+  {
+    "referencia": "EX-0002",
+    "nombre": "Taller Tricahue",
+    "rut": "DEMO-2",
+    "email": "ficha2@cordillera.invalid",
+    "telefono": "DEMO-TELEFONO-2",
+    "direccion": "Pasaje de Demostración 2, Chile",
+    "ramo": "transporte",
+    "vencimiento": "2026-12-07"
+  },
+  {
+    "referencia": "EX-0003",
+    "nombre": "Bodega Canelo",
+    "rut": "DEMO-3",
+    "email": "ficha3@cordillera.invalid",
+    "telefono": "DEMO-TELEFONO-3",
+    "direccion": "Pasaje de Demostración 3, Chile",
+    "ramo": "responsabilidad",
+    "vencimiento": "2026-12-11"
+  },
+  {
+    "referencia": "EX-0004",
+    "nombre": "Panadería Quelén",
+    "rut": "DEMO-4",
+    "email": "ficha4@cordillera.invalid",
+    "telefono": "DEMO-TELEFONO-4",
+    "direccion": "Pasaje de Demostración 4, Chile",
+    "ramo": "incendio",
+    "vencimiento": "2026-12-15"
+  },
+  {
+    "referencia": "EX-0005",
+    "nombre": "Textiles Lingue",
+    "rut": "DEMO-5",
+    "email": "ficha5@cordillera.invalid",
+    "telefono": "DEMO-TELEFONO-5",
+    "direccion": "Pasaje de Demostración 5, Chile",
+    "ramo": "transporte",
+    "vencimiento": "2026-12-19"
+  },
+  {
+    "referencia": "EX-0006",
+    "nombre": "Transportes Queltehue",
+    "rut": "DEMO-6",
+    "email": "ficha6@cordillera.invalid",
+    "telefono": "DEMO-TELEFONO-6",
+    "direccion": "Pasaje de Demostración 6, Chile",
+    "ramo": "responsabilidad",
+    "vencimiento": "2026-12-23"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "cordillera-operaciones",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/servidor.ts",
+    "test": "node --test tests/*.test.ts"
+  }
+}
