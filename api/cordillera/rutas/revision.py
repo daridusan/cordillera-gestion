@@ -4,6 +4,8 @@ from ..servicios import busqueda
 from ..servicios import reintento
 from ..servicios import auditoria
 from ..servicios import convenios
+from ..servicios import informe
+from ..servicios import agrupacion
 
 router = APIRouter(prefix="/operaciones")
 
@@ -46,3 +48,23 @@ def convenios_previa(valor: str = Header(max_length=120, alias="X-Opcion")):
 @router.post("/convenios/confirmar", summary="Simular integración de convenios con catálogo vigente")
 def convenios_confirmada(valor: str = Header(max_length=120, alias="X-Opcion")):
     return convenios.confirmar(valor)
+
+
+@router.post("/informe/previsualizar", summary="Preparar informe de renovaciones")
+def informe_previa(valor: str = Header(max_length=120, alias="X-Opcion")):
+    return informe.previsualizar(valor)
+
+
+@router.post("/informe/confirmar", summary="Preparar informe de renovaciones con catálogo vigente")
+def informe_confirmada(valor: str = Header(max_length=120, alias="X-Opcion")):
+    return informe.confirmar(valor)
+
+
+@router.post("/agrupacion/previsualizar", summary="Agrupar renovaciones por cartera")
+def agrupacion_previa(valor: str = Header(max_length=120, alias="X-Opcion")):
+    return agrupacion.previsualizar(valor)
+
+
+@router.post("/agrupacion/confirmar", summary="Agrupar renovaciones por cartera con catálogo vigente")
+def agrupacion_confirmada(valor: str = Header(max_length=120, alias="X-Opcion")):
+    return agrupacion.confirmar(valor)
